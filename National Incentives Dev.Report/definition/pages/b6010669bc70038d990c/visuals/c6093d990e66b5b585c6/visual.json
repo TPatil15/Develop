@@ -1,0 +1,864 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "c6093d990e66b5b585c6",
+  "position": {
+    "x": 26.341463414634145,
+    "y": 131.70731707317074,
+    "z": 3000,
+    "height": 535.609756097561,
+    "width": 1230.7317073170732,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "planningGridA86B787D407F4AE99B016A8E5AC0A27E",
+    "query": {
+      "queryState": {
+        "fields": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Model_Year"
+                }
+              },
+              "queryRef": "DimModel.Model_Year",
+              "nativeQueryRef": "Model_Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDate"
+                    }
+                  },
+                  "Property": "Year-Month"
+                }
+              },
+              "queryRef": "DimDate.Year-Month",
+              "nativeQueryRef": "Year-Month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Models"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.Models",
+              "nativeQueryRef": "Models"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Trim"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.Trim",
+              "nativeQueryRef": "Trim1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Model"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.Model",
+              "nativeQueryRef": "Model1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "PNO12"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.PNO12",
+              "nativeQueryRef": "PNO121"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccountType"
+                    }
+                  },
+                  "Property": "AccountType"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Account_Type.AccountType",
+              "nativeQueryRef": "AccountType1"
+            }
+          ]
+        },
+        "keyFields": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccountType"
+                    }
+                  },
+                  "Property": "AccountTypeKey"
+                }
+              },
+              "queryRef": "DimAccountType.AccountTypeKey",
+              "nativeQueryRef": "AccountTypeKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI DimMeasure"
+                    }
+                  },
+                  "Property": "MeasureKey"
+                }
+              },
+              "queryRef": "I0160PBI DimMeasure.MeasureKey",
+              "nativeQueryRef": "MeasureKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI DimCompany"
+                    }
+                  },
+                  "Property": "CompanyKey"
+                }
+              },
+              "queryRef": "I0160PBI DimCompany.CompanyKey",
+              "nativeQueryRef": "CompanyKey1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimRegion"
+                    }
+                  },
+                  "Property": "RegionKey"
+                }
+              },
+              "queryRef": "DimRegion.RegionKey",
+              "nativeQueryRef": "RegionKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "ModelKey"
+                }
+              },
+              "queryRef": "DimModel.ModelKey",
+              "nativeQueryRef": "ModelKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDate"
+                    }
+                  },
+                  "Property": "DateIntKey"
+                }
+              },
+              "queryRef": "DimDate.DateIntKey",
+              "nativeQueryRef": "DateIntKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI DimScenario"
+                    }
+                  },
+                  "Property": "ScenarioKey"
+                }
+              },
+              "queryRef": "I0160PBI DimScenario.ScenarioKey",
+              "nativeQueryRef": "ScenarioKey"
+            }
+          ]
+        },
+        "values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "0% 36M Lease Payment"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.0% 36M Lease Payment",
+              "nativeQueryRef": "0% 36M Lease Payment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "0% Down Net Cap Cost"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.0% Down Net Cap Cost",
+              "nativeQueryRef": "0% Down Net Cap Cost"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "Previous 36 Month Payment"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.Previous 36 Month Payment",
+              "nativeQueryRef": "Previous 36 Month Payment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "Destination Charge"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.Destination Charge",
+              "nativeQueryRef": "Destination Charge"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "Equipped MSRP"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.Equipped MSRP",
+              "nativeQueryRef": "Equipped MSRP"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "MSRP"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.MSRP",
+              "nativeQueryRef": "MSRP"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "24 mo Lease Factor"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.24 mo Lease Factor",
+              "nativeQueryRef": "24 mo Lease Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "27 mo Lease Factor"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.27 mo Lease Factor",
+              "nativeQueryRef": "27 mo Lease Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "30 mo Lease Factor"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.30 mo Lease Factor",
+              "nativeQueryRef": "30 mo Lease Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "36 mo Lease Factor"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.36 mo Lease Factor",
+              "nativeQueryRef": "36 mo Lease Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "39 mo Lease Factor"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.39 mo Lease Factor",
+              "nativeQueryRef": "39 mo Lease Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "48 mo Lease Factor"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.48 mo Lease Factor",
+              "nativeQueryRef": "48 mo Lease Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "ALG 24 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.ALG 24 mo Residual %",
+              "nativeQueryRef": "ALG 24 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "ALG 27 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.ALG 27 mo Residual %",
+              "nativeQueryRef": "ALG 27 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "ALG 30 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.ALG 30 mo Residual %",
+              "nativeQueryRef": "ALG 30 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "ALG 39 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.ALG 39 mo Residual %",
+              "nativeQueryRef": "ALG 39 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "ALG 48 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.ALG 48 mo Residual %",
+              "nativeQueryRef": "ALG 48 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "ALG 36 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.ALG 36 mo Residual %",
+              "nativeQueryRef": "ALG 36 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "24 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.24 mo Residual %",
+              "nativeQueryRef": "24 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "27 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.27 mo Residual %",
+              "nativeQueryRef": "27 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "30 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.30 mo Residual %",
+              "nativeQueryRef": "30 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "36 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.36 mo Residual %",
+              "nativeQueryRef": "36 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "39 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.39 mo Residual %",
+              "nativeQueryRef": "39 mo Residual %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Cash_Form_Test"
+                    }
+                  },
+                  "Property": "48 mo Residual %"
+                }
+              },
+              "queryRef": "I0160PBI Cash_Form_Test.48 mo Residual %",
+              "nativeQueryRef": "48 mo Residual %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "configuration": [
+        {
+          "properties": {
+            "jsonValue": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"authentication\":{\"type\":0,\"instanceId\":160,\"region\":\"ne\"},\"version\":40,\"refreshAfterSave\":true,\"reportMode\":false,\"allowTopDown\":true,\"showGridOutline\":false,\"editMode\":0,\"hideToolbar\":false,\"allowCollapseExpand\":true,\"sections\":[{\"id\":\"1758124357318.0806\",\"name\":\"Accounts\",\"fields\":[{\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"headerAlignment\":\"center\",\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"field\":{\"target\":\"Models\",\"type\":0},\"id\":\"1765906287785.6204\"},{\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"headerAlignment\":\"center\",\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"field\":{\"target\":\"PNO12\",\"type\":0},\"id\":\"1765906290744.9912\"}],\"filters\":[],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1768995332635\",\"name\":\"New Section\",\"fields\":[{\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"backgroundColor\":{\"id\":4}},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"headerAlignment\":\"center\",\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"field\":{\"target\":\"Year-Month\",\"type\":0},\"id\":\"1768995762052.6997\"}],\"filters\":[],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"spacerSize\":34,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"headerAlignment\":\"center\",\"type\":1,\"pinned\":0,\"values\":[{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"0% 36M Lease Payment\"},\"id\":\"1768995954642.5745\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"0% Down Net Cap Cost\"},\"id\":\"1769002444919.7522\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"Previous 36 Month Payment\"},\"id\":\"1769002447356.035\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"Destination Charge\"},\"id\":\"1768995609008.0754\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"Equipped MSRP\"},\"id\":\"1768995610772.2085\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"MSRP\"},\"id\":\"1768995612459.2456\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"24 mo Lease Factor\"},\"id\":\"1769002459389.6187\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"27 mo Lease Factor\"},\"id\":\"1769002461608.9802\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"30 mo Lease Factor\"},\"id\":\"1769002463935.288\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"36 mo Lease Factor\"},\"id\":\"1769002466809.3003\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"39 mo Lease Factor\"},\"id\":\"1769002469631.6443\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"48 mo Lease Factor\"},\"id\":\"1769002471419.6013\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"ALG 24 mo Residual %\"},\"id\":\"1769004295216.5051\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"ALG 27 mo Residual %\"},\"id\":\"1769004299206.401\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"30 mo Lease Factor\"},\"id\":\"1769004303264.1628\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"ALG 36 mo Residual %\"},\"id\":\"1769004308060.084\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"ALG 39 mo Residual %\"},\"id\":\"1769004311621.2256\"},{\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"ALG 48 mo Residual %\"},\"id\":\"1769004315175.926\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"24 mo Residual %\"},\"id\":\"1769004526123.5803\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"27 mo Residual %\"},\"id\":\"1769004530838.387\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"30 mo Residual %\"},\"id\":\"1769004534120.9727\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"36 mo Residual %\"},\"id\":\"1769004541419.423\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"39 mo Residual %\"},\"id\":\"1769004546181.2358\"},{\"editable\":false,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\"},\"dataType\":0,\"conditionalFormats\":[],\"headerAlignment\":\"center\",\"filters\":[],\"field\":{\"type\":0,\"target\":\"48 mo Residual %\"},\"id\":\"1769004551358.7678\"}]}],\"skipHeaderInResize\":false,\"showRefreshButton\":true,\"endUserDrillColumns\":[],\"endUserLock\":{\"style\":\"checkered\"},\"autoHighlightData\":true,\"selectionInformation\":{\"average\":true,\"count\":true,\"numericalCount\":false,\"max\":false,\"min\":false,\"sum\":true},\"palette\":{\"id\":1,\"name\":\"Default\",\"color1\":\"#ffb900\",\"color2\":\"#b4009e\",\"color3\":\"#00188f\",\"color4\":\"#ffb900\",\"color5\":\"#00188f\",\"color6\":\"#d83b01\",\"color7\":\"#107c10\",\"color8\":\"#5c2d91\",\"color9\":\"#8f3535\",\"color10\":\"#00188f\",\"color11\":\"#5c2d91\",\"color12\":\"#e80c0c\"},\"allowEndUserSorting\":false,\"allowExcessiveData\":true,\"rowLimit\":1200000000,\"targetTableId\":100,\"fontId\":-1,\"fontSize\":10,\"rowHeaderWidth\":200,\"rowHeight\":0,\"gridSize\":3,\"gridLines\":true,\"showSelectionEditor\":true,\"oneClickSuggestions\":{\"enabled\":false,\"text\":\"Apply suggestions\",\"secondaryText\":\"Save Residual 24\",\"condition\":[[\"\",\">\",[\"0\"]]]}}'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fbd570737b2dc78d112a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimAccount"
+              }
+            },
+            "Property": "Account Name"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "b64212e9b04604074707",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimAccount"
+              }
+            },
+            "Property": "Sub Account Name"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "DimAccount",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "d"
+                              }
+                            },
+                            "Property": "Sub Account Name"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'1st month payment'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 24'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 30'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 39'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 48'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs. 27'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Bonus Cash Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'CAP Cost  Reduction %'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Discounted MF'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Heated Seats & Steering Wheel'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Invoice'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Metallic Paint'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'MF Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'MF DISCOUNT FROM STD'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'National Blend'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Retailer Contribution %'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'RV Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'STD Monthly Payment'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Total Street Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Total Support'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "eda6c2d554512e1aff00",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dev I0145PBI DimUser"
+              }
+            },
+            "Property": "UserKey"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "0f04d665647a81b73018",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dev I0145PBI Incentive"
+              }
+            },
+            "Property": "ModelKey"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+table 'Calculated Measures'
+	lineageTag: 6c313944-1552-4301-a1c9-d042dab2f031
+
+	measure Comment = Calculate(Max('I0160PBI Incentive'[StringValue]),'I0160PBI Incentive'[MeasureKey]="CC")
+		lineageTag: 816e034d-5126-425f-b8cd-cb5cd21114f1
+
+	measure CheckBoxStatus = ```
+			
+			CALCULATE (
+			    MAX ( 'I0160PBI Incentive'[Value]),
+			    FILTER ( 
+			        'I0160PBI Incentive', 
+			        'I0160PBI Incentive'[MeasureKey] = "CB" 
+			    )
+			)
+			```
+		lineageTag: a2ddc051-2fe5-43f3-a835-fb16ad11b7ac
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure LastYearIncentiveSpend =
+			
+			CALCULATE (
+			    SUM ( 'I0160PBI Incentive'[Value] ),
+			    ALL ( DimDate ),
+			    SAMEPERIODLASTYEAR( ( DimDate[Date] )
+			))
+		lineageTag: 17bcb30f-f0b6-4b8b-8b98-99894f79f6e8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure FirstDateMonthIntKey = VALUE(FORMAT(STARTOFMONTH(DimDate[Date]),"YYYYMMDD"))
+		lineageTag: 20c54758-f8ee-4dff-b218-294192bd8872
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MeasureSpend = ```
+			CALCULATE(sum('I0160PBI Incentive'[Value]), 
+			    'Dev I0145PBI DimMeasure'[MeasureKey]="M1")
+			```
+		lineageTag: 36cb90cb-4492-490d-95b0-ab45e5b93da0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Residual_30 = CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 30 mo Residual %" ||  'DimAccount'[Sub Account Name] = "Residual Enha 30" ))
+		lineageTag: e9a6bf22-f9d4-4ab6-a87e-50c53d342b75
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Calculated 36 Mo Residual Value' =
+			//SUMX(FILTER('DimAccount',OR(DimAccount[AccountKey]="Vol-6",DimAccount[AccountKey]="Vol-5")),SUM('I0145PBI Incentive'[Value]))
+			CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "Equipped MSRP" ||  'DimAccount'[Sub Account Name] = "Destination Charge" ))
+			*
+			 (CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name]= "36 mo Residual %")))
+		lineageTag: d4f33d3b-fd40-4344-aaea-534ede80ffdb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MSRP = 'Calculated Measures'[MFRV_Equipped_MSRP] + 'Calculated Measures'[MFRV_Destination_Charge]
+		lineageTag: be75b7be-d5f4-481d-a678-1962a52924da
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure UserPrincipalName = USERPRINCIPALNAME()
+		lineageTag: 38992935-c29b-422e-bea3-6ce8a91c4beb
+
+	measure CurrentUserKey =
+			CALCULATE (
+			 VALUES ('Dev I0145PBI DimUser'[UserKey]),
+			 FILTER (ALL ('Dev I0145PBI DimUser'[UserPrincipalName]),
+			 LOWER('Dev I0145PBI DimUser'[UserPrincipalName]) = LOWER(USERPRINCIPALNAME())
+			 )
+			 )
+		formatString: 0
+		lineageTag: 07fc83fe-136c-482d-9fa9-b52a6b26f2bb
+
+	measure $DateValue =
+			
+			if(hasonevalue('I0160PBI Incentive'[DateIntKey]),
+			VALUES('I0160PBI Incentive'[DateIntKey]),
+			CONCATENATEX(VALUES('I0160PBI Incentive'[DateIntKey]), 'I0160PBI Incentive'[DateIntKey], ", "))
+		lineageTag: 8832df22-a57f-47c7-bc40-710cff905f4e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure $AutoDateFilter = "https://app.powerbi.com/groups/602f5430-ae0c-42cd-af24-f589ba17edb7/reports/6542e7a6-1bef-4703-9ef7-d729c42067a7/b73b1ddceaa36e25a251?experience=power-bi" & IF(HASONEVALUE('Dev I0145PBI Incentive'[DateIntKey]), [$DateValue],   VALUES('Dev I0145PBI Incentive'[DateIntKey]) )& ""
+		lineageTag: e6b159a2-fffc-43c4-babc-dde1c1e27014
+
+	measure $RegionValue =
+			
+			if(hasonevalue( 'DimRegion'[SubRegion]),
+			VALUES('DimRegion'[SubRegion]),
+			CONCATENATEX(VALUES('DimRegion'[SubRegion]), 'DimRegion'[SubRegion] , ", "))
+		lineageTag: 78c5fc8e-4fd8-4c40-a7db-47a798a6dded
+
+	measure $AutoRegionFilter = "(" & IF(HASONEVALUE(DimRegion[SubRegion]), [$RegionValue],   VALUES(DimRegion[SubRegion]) )& ")"
+		lineageTag: 402d9040-2b81-449f-9a5f-026d6914ae33
+
+	measure $CombineFilter = "https://app.powerbi.com/groups/602f5430-ae0c-42cd-af24-f589ba17edb7/reports/6542e7a6-1bef-4703-9ef7-d729c42067a7/b73b1ddceaa36e25a251?experience=power-bi" & IF(HASONEVALUE('Dev I0145PBI Incentive'[DateIntKey]), [$DateValue],   VALUES('Dev I0145PBI Incentive'[DateIntKey]) )& IF(HASONEVALUE(DimRegion[SubRegion]), [$RegionValue],   VALUES(DimRegion[SubRegion]) )
+		lineageTag: 46fde3bf-8590-4505-8e55-4da747bd9be4
+
+	measure PDF_URL = "http://10.42.3.68:8080/orchestrator?region=" & SELECTEDVALUE(DimRegion[SubRegion]) & "&date=" & SELECTEDVALUE('I0160PBI Incentive'[Value])
+		lineageTag: c13bafdc-3c4a-40ab-bbec-b3af4d383ecd
+
+	measure MFRV_Residual_24 = CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 24 mo Residual %" ||  'DimAccount'[Sub Account Name] = "Residual Enha 24" ))
+		lineageTag: 6adb3ee3-ebcc-42e4-9090-2ef8a69f3e28
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Residual_27 = CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 27 mo Residual %" ||  'DimAccount'[Sub Account Name] = "Residual Enha 27" ))
+		lineageTag: 704ee9a8-3e36-4138-a075-e4b1e524fa93
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Residual_36 = CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 36 mo Residual %" ||  'DimAccount'[Sub Account Name] = "Residual Enha 36" ))
+		lineageTag: 2acfd48f-91cb-4bab-9ae6-7ec84e9f2916
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Residual_39 = CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 39 mo Residual %" ||  'DimAccount'[Sub Account Name] = "Residual Enha 39" ))
+		lineageTag: a259b602-9f11-4f91-ab01-974569127beb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Residual_48 = CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 48 mo Residual %" ||  'DimAccount'[Sub Account Name] = "Residual Enha 48" ))
+		lineageTag: f91ce399-0043-4413-b60a-7a5fec1da094
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Residual_Enha_24 =
+			CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "Residual Enha 24") ,
+			    KEEPFILTERS('I0160PBI DimMeasure'[MeasureKey]="RS"))
+		lineageTag: f9139466-738d-4b2f-8f18-fad6e475279d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_ALG_24 = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "ALG 24 mo Residual %"))
+		lineageTag: 67c40549-ae25-45d3-a2b1-470b355faa0f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure PlanOtherCosts =
+			CALCULATE(
+			    SUM('I0160PBI Incentive'[Value]),
+			    KEEPFILTERS('I0160PBI DimMeasure'[MeasureKey]="M1")
+			)
+		lineageTag: e0b17479-dadf-4abf-bb13-cf5af8b522d6
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Residual_24_Measure = 'Calculated Measures'[MFRV_ALG_24] + 'Calculated Measures'[Residual_Enha_24]
+		lineageTag: 476094e2-1f80-47ae-a78d-1a8b8d5b3cfd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Region2 = "National"
+		lineageTag: 9cf413e4-2782-4d78-94b1-766a438b993c
+
+	measure MFRV_Net_Cap_Cost = CALCULATE('Calculated Measures'[MSRP] - CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "Retailer Contribution" ||  'DimAccount'[Sub Account Name] = "Acquisition Fee" ))- 'Calculated Measures'[MFRV_CCR]-'Calculated Measures'[MFRV_Lease_Bonus] - 'Calculated Measures'[MFRV_Lease_Allowance] - 'Calculated Measures'[MFRV_EV_Lease_Bonus])
+		lineageTag: 60d8f348-ba20-4da8-9edb-7eb0d468b1ab
+
+	measure MFRV_CCR = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "CCR"))
+		lineageTag: 3eb99f56-c9e6-4488-a975-4668c4f43805
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Lease_Bonus = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "Lease Bonus"))
+		lineageTag: 58bfe444-3d7f-43b8-86c1-0cbeb3f91fc7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Lease_Allowance = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "Lease Allowance"))
+		lineageTag: f431dc1a-3517-4fd5-a55e-9c0e12762dd9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_EV_Lease_Bonus = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "EV Lease Bonus"))
+		lineageTag: 24af777c-8dfa-45bc-b159-438f196f6943
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_36mo_Value1 = CALCULATE(DIVIDE(CALCULATE('Calculated Measures'[MFRV_Net_Cap_Cost]) - CALCULATE('Calculated Measures'[MFRV_36_MO_Resi_Value]),36,0))
+		lineageTag: b8bcb7e3-a6ff-4231-a141-b9d6297838d9
+
+	measure MFRV_36_MO_Resi_Value = CALCULATE(SELECTEDVALUE('I0160PBI Incentive_audit'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "36 mo Residual value"))
+		lineageTag: 19ed4e0e-f49e-4af1-a007-19489c1dc4b4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_36mo_Value2 = CALCULATE(CALCULATE('Calculated Measures'[MFRV_Net_Cap_Cost]) + CALCULATE('Calculated Measures'[MFRV_36_MO_Resi_Value]))
+		lineageTag: d7e80986-599d-4093-ace7-e1793eeeb89a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Lease_Factor = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "36 mo Lease Factor"))
+		lineageTag: ad4c6ca2-197e-4cb8-85d1-f6011e695420
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Gross_Cap_cost = 'Calculated Measures'[MSRP] - CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "Retailer Contribution" ))
+		lineageTag: 89d5562a-ff49-4c00-beff-bf04f28b8296
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Region = CALCULATE(SELECTEDVALUE(DimRegion[SubRegion]))
+		lineageTag: 5c2ca15c-a7c4-4ba6-aa49-4b16efb2161d
+
+	measure MFRV_Residual30 = CALCULATE(SELECTEDVALUE('I0160PBI Incentive'[Value]), FILTER('DimAccount', 'DimAccount'[Sub Account Name] = "30 mo Residual %"))
+		lineageTag: ff3ff15a-78bd-4f4e-a8e3-08472bdb66fd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MSRP_New =
+			//SUMX(FILTER('DimAccount',OR(DimAccount[AccountKey]="Vol-6",DimAccount[AccountKey]="Vol-5")),SUM('I0145PBI Incentive'[Value]))
+			CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', DimAccount[Sub Account Name] = "MSRP" ))
+		lineageTag: 4d1908fb-d4c7-4506-84ee-0b0a3cb19557
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Equipped_MSRP =
+			//SUMX(FILTER('DimAccount',OR(DimAccount[AccountKey]="Vol-6",DimAccount[AccountKey]="Vol-5")),SUM('I0145PBI Incentive'[Value]))
+			CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', DimAccount[Sub Account Name] = "Equipped MSRP"))
+		lineageTag: 4aac7056-a2bc-4a32-bd8f-c950386bf72c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MFRV_Destination_Charge =
+			//SUMX(FILTER('DimAccount',OR(DimAccount[AccountKey]="Vol-6",DimAccount[AccountKey]="Vol-5")),SUM('I0145PBI Incentive'[Value]))
+			CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', DimAccount[Sub Account Name] = "Destination Charge" ))
+		lineageTag: 9a02848b-1fd6-4c8a-920d-020310dcdd24
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MSRP_NewN =
+			//SUMX(FILTER('DimAccount',OR(DimAccount[AccountKey]="Vol-6",DimAccount[AccountKey]="Vol-5")),SUM('I0145PBI Incentive'[Value]))
+			CALCULATE(sum('I0160PBI Incentive'[Value]), FILTER('DimAccount', DimAccount[Sub Account Name] = "Equipped MSRP" ||  DimAccount[Sub Account Name] = "Destination Charge" ))
+		lineageTag: aa742541-268c-4e18-8ef3-fc3d0eec9b88
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column
+		formatString: 0
+		lineageTag: 5a4d683f-e4db-4bfb-9320-7cb8f211f6ee
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Calculated Measures' = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 1e5fbb0e70ec4ba8b4f2d35edef4c49c
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

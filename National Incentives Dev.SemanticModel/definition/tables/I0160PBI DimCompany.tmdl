@@ -1,0 +1,63 @@
+table 'I0160PBI DimCompany'
+	lineageTag: dc6d0dd3-ea8b-4c27-aaf7-03352e02fa4a
+
+	column CompanyKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 80f53b99-571b-4e6c-a952-d70b97b83163
+		summarizeBy: none
+		sourceColumn: CompanyKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyIsArchived
+		dataType: boolean
+		isNullable: false
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: 95d61d4c-4326-4b1c-9549-c9b2e849a2f1
+		summarizeBy: none
+		sourceColumn: CompanyIsArchived
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyCode
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 5454ce08-378f-4303-a51f-4506e3b5b30b
+		summarizeBy: none
+		sourceColumn: CompanyCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 89bedcf4-4a2a-403d-a156-4c6693b62f87
+		summarizeBy: none
+		sourceColumn: CompanyName
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyCurrencyKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(3)
+		lineageTag: 3d1ac51c-244f-46ef-adad-b9a26a93a1b5
+		summarizeBy: none
+		sourceColumn: CompanyCurrencyKey
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'I0160PBI DimCompany' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("aimplan-sqlne.database.windows.net", "I0160"),
+				    I0160PBI_DimCompany = Source{[Schema="I0160PBI",Item="DimCompany"]}[Data]
+				in
+				    I0160PBI_DimCompany
+

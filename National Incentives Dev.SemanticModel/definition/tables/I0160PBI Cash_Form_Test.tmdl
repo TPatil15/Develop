@@ -1,0 +1,807 @@
+table 'I0160PBI Cash_Form_Test'
+	lineageTag: 4fd6ffd6-f474-4e75-b92e-fefcd0080328
+
+	column CompanyKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 8261cfdb-65fd-4164-a0d0-1c0420ad816c
+		summarizeBy: none
+		sourceColumn: CompanyKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 179d8f56-349e-4484-b525-1a77cb3e665f
+		summarizeBy: none
+		sourceColumn: ScenarioKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateIntKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 53d472db-7bba-4135-a44a-4f175caf0f80
+		summarizeBy: none
+		sourceColumn: DateIntKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 085f276d-45d3-4b5f-9fae-17224198b6f6
+		summarizeBy: none
+		sourceColumn: MeasureKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModelKey
+		dataType: double
+		isNullable: false
+		sourceProviderType: decimal(18, 4)
+		lineageTag: d7c922c9-f042-4da7-88df-bf62848f85f1
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CostCenterKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: a7ad6856-cfa7-4301-bb30-d501c03a8bba
+		summarizeBy: none
+		sourceColumn: CostCenterKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column RegionKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 83f72a94-b6a4-4614-8e3e-f34cf717564d
+		summarizeBy: none
+		sourceColumn: RegionKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountTypeKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: a769e469-5578-4439-a669-23a81fa6a8cb
+		summarizeBy: none
+		sourceColumn: AccountTypeKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountType
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: a8f8bb45-cd70-4c38-af7d-2ef589c63d40
+		summarizeBy: none
+		sourceColumn: AccountType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Equipped MSRP'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 2061fd37-77ee-485e-981a-33c71908105f
+		summarizeBy: none
+		sourceColumn: Equipped MSRP
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Destination Charge'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 16f8dd70-361f-43c1-bf7b-5ea5f6ad6a60
+		summarizeBy: none
+		sourceColumn: Destination Charge
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MSRP
+		dataType: double
+		formatString: 0.00
+		sourceProviderType: decimal(18, 5)
+		lineageTag: bbf2e835-6f39-42cc-8da7-5dbff8a15b19
+		summarizeBy: none
+		sourceColumn: MSRP
+
+		annotation SummarizationSetBy = User
+
+	column 'Retailer Contribution'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 23c75376-baa3-4b1e-a582-1883a7079ac9
+		summarizeBy: sum
+		sourceColumn: Retailer Contribution
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Gross Cap Cost'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: be015079-a29c-456d-abe5-094ae3c9f7ec
+		summarizeBy: none
+		sourceColumn: Gross Cap Cost
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Acquisition Fee'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 85d2e367-97f9-427f-bb80-66d824b4db79
+		summarizeBy: none
+		sourceColumn: Acquisition Fee
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CCR
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 55dd07d6-f59c-416c-9f37-665a763c1e68
+		summarizeBy: none
+		sourceColumn: CCR
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Lease Bonus'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 1ce41dce-ead5-4f4e-a742-715daf7d8447
+		summarizeBy: none
+		sourceColumn: Lease Bonus
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Lease Allowance'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: d26b943d-5373-47f0-8d53-8db8f6bd624c
+		summarizeBy: none
+		sourceColumn: Lease Allowance
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'EV Lease Bonus'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 2522ec89-1af1-48de-bbff-3275f0c4711b
+		summarizeBy: none
+		sourceColumn: EV Lease Bonus
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Net Cap Cost'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 30f84d31-3d61-48b9-9068-a54dc1caf387
+		summarizeBy: none
+		sourceColumn: Net Cap Cost
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Term
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: f23c5c95-4888-4bf4-ae99-658f4ad11e90
+		summarizeBy: sum
+		sourceColumn: Term
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '24 mo Lease Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 916daf2f-af38-47f1-8c86-626a7da24e27
+		summarizeBy: none
+		sourceColumn: 24 mo Lease Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ALG 24 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: b238aa5c-35a8-4d0d-a524-c6a54c05d51f
+		summarizeBy: none
+		sourceColumn: ALG 24 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Residual Enha 24'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 0e1e1482-53ef-4ab3-91af-675ac5c0b5fe
+		summarizeBy: sum
+		sourceColumn: Residual Enha 24
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '24 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 9357495a-0740-469d-a818-0e1dfbd1f97a
+		summarizeBy: none
+		sourceColumn: 24 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '24 mo Residual Value'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 464d6d77-297a-417a-921e-03c061c9ef2a
+		summarizeBy: sum
+		sourceColumn: 24 mo Residual Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '24 Month Payment Orig'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: f4ad08be-cbb8-4a48-8325-1dab36434389
+		summarizeBy: sum
+		sourceColumn: 24 Month Payment Orig
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '24 Month Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 321d1922-690f-4d1a-a7f3-c9845e9b66ce
+		summarizeBy: sum
+		sourceColumn: 24 Month Payment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '27 mo Lease Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 239498cf-3cbc-416f-b612-8ea93a7b6fee
+		summarizeBy: none
+		sourceColumn: 27 mo Lease Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ALG 27 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 36baa3a5-2628-4ac7-82fa-4ca79080670f
+		summarizeBy: none
+		sourceColumn: ALG 27 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Residual Enha 27'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: d3e2918a-28ea-4f64-813a-f8543efef38f
+		summarizeBy: sum
+		sourceColumn: Residual Enha 27
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '27 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 15ec1087-d6d0-4511-a7ee-886828cb5e8f
+		summarizeBy: none
+		sourceColumn: 27 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '27 mo Residual Value'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: db08a30a-06a8-41b7-b2df-59e10cba0879
+		summarizeBy: sum
+		sourceColumn: 27 mo Residual Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '27 Month Payment Orig'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 0d99a7ca-3e28-4875-bdb8-fdcf4b8c212d
+		summarizeBy: sum
+		sourceColumn: 27 Month Payment Orig
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '27 Month Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: bb1f609b-f2b4-4698-9e91-a8e7ae4ecdb2
+		summarizeBy: sum
+		sourceColumn: 27 Month Payment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '30 mo Lease Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 6be6a6fd-31ce-4b64-9cfb-eb0d5ee708d3
+		summarizeBy: none
+		sourceColumn: 30 mo Lease Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ALG 30 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 2ee3c5bc-c312-4be0-8072-6c54da388602
+		summarizeBy: none
+		sourceColumn: ALG 30 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Residual Enha 30'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 71ffa8ce-6cac-4e9a-85e1-ff81074471af
+		summarizeBy: sum
+		sourceColumn: Residual Enha 30
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '30 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: d0b65ab7-a744-426a-85af-9998658b6279
+		summarizeBy: none
+		sourceColumn: 30 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '30 mo Residual Value'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 614795ab-8dad-48c7-8218-29046bec834d
+		summarizeBy: sum
+		sourceColumn: 30 mo Residual Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '30 Month Payment Orig'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: a060e06c-31e6-4c55-8f48-fc8aeec374e8
+		summarizeBy: sum
+		sourceColumn: 30 Month Payment Orig
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '30 Month Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 67c9bf92-45a8-485c-9971-39756cc05dbe
+		summarizeBy: sum
+		sourceColumn: 30 Month Payment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '36 mo Lease Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: add104b1-4a2a-4d8b-9070-0043e8b122f0
+		summarizeBy: none
+		sourceColumn: 36 mo Lease Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ALG 36 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 7814e64d-ca18-4bad-a5d1-bfbe9298ab65
+		summarizeBy: none
+		sourceColumn: ALG 36 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Residual Enha 36'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 6dedacc1-3986-444f-806c-50e365a93a9c
+		summarizeBy: sum
+		sourceColumn: Residual Enha 36
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '36 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 271898b6-0380-490d-86e4-f30aed7f73a4
+		summarizeBy: none
+		sourceColumn: 36 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '36 mo Residual Value'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: f67fedf7-2ed3-4e16-a5bb-b2ed8c72b1c3
+		summarizeBy: sum
+		sourceColumn: 36 mo Residual Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '36 Month Payment Orig'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: d1696bb6-9136-4448-9b31-b57a421264cb
+		summarizeBy: sum
+		sourceColumn: 36 Month Payment Orig
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '36 Month Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: a033b3c2-2e3c-44db-8d20-1fb5ad16313b
+		summarizeBy: sum
+		sourceColumn: 36 Month Payment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Previous 36 Month Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: d04918f1-ddeb-4794-995b-3908a664e342
+		summarizeBy: none
+		sourceColumn: Previous 36 Month Payment
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'MoM 36 Month Payment Difference'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: f053d434-c210-4604-9fbe-28c1ea17a682
+		summarizeBy: none
+		sourceColumn: MoM 36 Month Payment Difference
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '39 mo Lease Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 01de8070-5264-4ebc-8606-81c017b50e21
+		summarizeBy: none
+		sourceColumn: 39 mo Lease Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ALG 39 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 88135b54-f88a-4f19-b658-a33af73508b9
+		summarizeBy: none
+		sourceColumn: ALG 39 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Residual Enha 39'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 2afb538a-79f2-4ec5-aefa-25f246184457
+		summarizeBy: sum
+		sourceColumn: Residual Enha 39
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '39 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 7c0ada9e-e42d-4e53-ad31-ce23f652cd91
+		summarizeBy: none
+		sourceColumn: 39 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '39 mo Residual Value'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 1d0c0bc8-374d-4dd8-ab92-3e7837d3743f
+		summarizeBy: sum
+		sourceColumn: 39 mo Residual Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '39 Month Payment Orig'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: fde08570-0ee7-46cc-a28c-d5b2225367b6
+		summarizeBy: sum
+		sourceColumn: 39 Month Payment Orig
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '39 Month Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: f6e5166b-3009-4172-9b4e-812255d4265e
+		summarizeBy: sum
+		sourceColumn: 39 Month Payment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '48 mo Lease Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 74e5e5a4-46c4-404c-8aad-899a4eb310ad
+		summarizeBy: none
+		sourceColumn: 48 mo Lease Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ALG 48 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 8c3512a0-2e3a-4f58-8ab1-15ec0c539e62
+		summarizeBy: none
+		sourceColumn: ALG 48 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Residual Enha 48'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 03ea7e8a-307d-418c-96ca-ac2de6328ca9
+		summarizeBy: sum
+		sourceColumn: Residual Enha 48
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '48 mo Residual %'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: e303f28f-5092-4ae8-8934-a7a87fa1167b
+		summarizeBy: none
+		sourceColumn: 48 mo Residual %
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '48 mo Residual Value'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: d1240a8a-27f8-4415-aa50-d710d8805e54
+		summarizeBy: sum
+		sourceColumn: 48 mo Residual Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Invoice
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: debf1d24-3454-41ac-b893-20b027beb96b
+		summarizeBy: sum
+		sourceColumn: Invoice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Gross Profit'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 3cd793d9-f375-4de9-b521-167566fea0f6
+		summarizeBy: none
+		sourceColumn: Gross Profit
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0% Down Net Cap Cost'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 1dac07fb-88ba-4f82-b673-b58461ac28f0
+		summarizeBy: none
+		sourceColumn: 0% Down Net Cap Cost
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0% 36M Lease Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: fcc8f883-1fbf-49f0-b162-0db4117f13fb
+		summarizeBy: none
+		sourceColumn: 0% 36M Lease Payment
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Previous 0% 36M Lease Payment'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: f7703807-48da-4829-8936-957370cc7529
+		summarizeBy: sum
+		sourceColumn: Previous 0% 36M Lease Payment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'MoM 0% 36M Lease Payment Difference'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 9767da00-a91c-4286-9929-fb42c466584e
+		summarizeBy: none
+		sourceColumn: MoM 0% 36M Lease Payment Difference
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Cash due at signing'
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 9ce61135-ba9c-49c0-965a-2387cddb9472
+		summarizeBy: sum
+		sourceColumn: Total Cash due at signing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RV Point Enhancement'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 7cbaebea-2363-4bbb-956f-5375e1cd68de
+		summarizeBy: sum
+		sourceColumn: RV Point Enhancement
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Mileage Factor'
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: bcc4b972-e4e1-4a00-9f63-9ef823cee712
+		summarizeBy: none
+		sourceColumn: Mileage Factor
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Allowance
+		dataType: double
+		sourceProviderType: decimal(38, 5)
+		lineageTag: 9fc72559-4d76-45b0-ae0e-78dd28390d8c
+		summarizeBy: sum
+		sourceColumn: Allowance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'I0160PBI Cash_Form_Test' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Cash_Form_Test = Source{[Schema="I0160PBI",Item="Cash_Form_Test"]}[Data]
+				in
+				    I0160PBI_Cash_Form_Test
+

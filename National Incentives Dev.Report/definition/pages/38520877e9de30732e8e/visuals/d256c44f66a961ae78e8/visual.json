@@ -1,0 +1,110 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "d256c44f66a961ae78e8",
+  "position": {
+    "x": 28.206686930091188,
+    "y": 102.12765957446808,
+    "z": 0,
+    "height": 617.629179331307,
+    "width": 1251.7933130699089
+  },
+  "visual": {
+    "visualType": "tableGridA86B787D407F4AE99B016A8E5AC0A27E",
+    "objects": {
+      "configuration": [
+        {
+          "properties": {
+            "jsonValue": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"authentication\":{\"type\":1,\"instanceId\":145,\"region\":\"ne\"},\"columnConfig\":[{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"MY\",\"fieldName\":\"MY\",\"hidden\":false,\"dataType\":5,\"pinned\":true,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":1,\"defaultValue\":null},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"Models\",\"fieldName\":\"Models\",\"hidden\":false,\"dataType\":5,\"pinned\":true,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":1},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"Volvo_ALG_Code\",\"fieldName\":\"Volvo_ALG_Code\",\"hidden\":false,\"dataType\":2,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6,\"format\":{\"useGrouping\":false}},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"PNO12\",\"fieldName\":\"PNO12\",\"hidden\":false,\"dataType\":5,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":1,\"defaultValue\":null},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"ALG_24\",\"fieldName\":\"ALG_24\",\"hidden\":false,\"dataType\":3,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"ALG_27\",\"fieldName\":\"ALG_27\",\"hidden\":false,\"dataType\":3,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"ALG_30\",\"fieldName\":\"ALG_30\",\"hidden\":false,\"dataType\":3,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"ALG_36\",\"fieldName\":\"ALG_36\",\"hidden\":false,\"dataType\":3,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"ALG_39\",\"fieldName\":\"ALG_39\",\"hidden\":false,\"dataType\":3,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"ALG_48\",\"fieldName\":\"ALG_48\",\"hidden\":false,\"dataType\":3,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6,\"defaultValue\":\"0\"},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"MRM\",\"fieldName\":\"MRM\",\"hidden\":false,\"dataType\":2,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"DateIntKey\",\"fieldName\":\"DateIntKey\",\"hidden\":false,\"dataType\":7,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":4,\"defaultValue\":null,\"uiDefaultValue\":null},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"Current_36_Mo_Payment\",\"fieldName\":\"Current_36_Mo_Payment\",\"hidden\":true,\"dataType\":3,\"pinned\":true,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6,\"defaultValue\":\"0\"},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"Previous_36_Mo_Payment\",\"fieldName\":\"Previous_36_Mo_Payment\",\"hidden\":true,\"dataType\":3,\"pinned\":true,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"MoM_Payment_Diff\",\"fieldName\":\"MoM_Payment_Diff\",\"hidden\":true,\"dataType\":3,\"pinned\":true,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":6},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"Model_Year\",\"fieldName\":\"Model_Year\",\"hidden\":true,\"dataType\":6,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":1},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"CreatedByUserId\",\"fieldName\":\"CreatedByUserId\",\"hidden\":true,\"dataType\":1,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":5},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"UpdatedAt\",\"fieldName\":\"UpdatedAt\",\"hidden\":true,\"dataType\":9,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"styles\":{},\"editType\":4},{\"isRequired\":true,\"isPrimarykey\":true,\"isIdentity\":true,\"allowEditing\":false,\"displayName\":\"RowId\",\"fieldName\":\"RowId\",\"hidden\":true,\"dataType\":1,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"styles\":{},\"editType\":6,\"format\":{},\"defaultValue\":null},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"UpdatedByUserId\",\"fieldName\":\"UpdatedByUserId\",\"hidden\":true,\"dataType\":1,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"styles\":{},\"editType\":5},{\"isRequired\":true,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":false,\"displayName\":\"CreatedAt\",\"fieldName\":\"CreatedAt\",\"hidden\":true,\"dataType\":9,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":4},{\"isRequired\":false,\"isPrimarykey\":false,\"isIdentity\":false,\"allowEditing\":true,\"displayName\":\"MY_Model\",\"fieldName\":\"MY_Model\",\"hidden\":false,\"dataType\":6,\"pinned\":false,\"fixedWidth\":false,\"columnWidth\":100,\"displaySemanticValue\":false,\"styles\":{},\"editType\":1,\"defaultValue\":\"NA\"}],\"sortColumns\":[{\"fieldName\":\"DateIntKey\",\"direction\":1}],\"tableId\":114,\"allowAdding\":true,\"allowDeleting\":true,\"sizeColumnsToFit\":false,\"filterSeparator\":\",\",\"version\":14,\"singleClickEdit\":true,\"palette\":{\"id\":1,\"name\":\"Default\",\"color1\":\"#ffb900\",\"color2\":\"#b4009e\",\"color3\":\"#00188f\",\"color4\":\"#ffb900\",\"color5\":\"#00188f\",\"color6\":\"#d83b01\",\"color7\":\"#107c10\",\"color8\":\"#5c2d91\",\"color9\":\"#8f3535\",\"color10\":\"#00188f\",\"color11\":\"#5c2d91\",\"color12\":\"#e80c0c\"},\"useExtendedTable\":false,\"showStatusPanel\":false,\"singleRowAdd\":false,\"minimizedGrid\":true,\"hideToolbar\":false,\"gridSize\":4,\"rowScaling\":0.95,\"headerScaling\":2.87,\"spacing\":1.5,\"cellPadding\":1,\"rowLimit\":8000,\"fontSize\":11,\"showSaveOnRow\":false,\"tenantId\":\"81fa766e-a349-4867-8bf4-ab35e250a08f\",\"showGridOutline\":false,\"headerBackgroundColor\":\"#f2e7c9\",\"newRowColor\":\"#9fd89f\"}'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'MF RV Data Input Form'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "4eb626703c4b79163071",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "I0145PBI MF RV National"
+              }
+            },
+            "Property": "MY"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "i",
+              "Entity": "I0145PBI MF RV National",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "i"
+                          }
+                        },
+                        "Property": "MY"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'2025'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'2025.5'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      }
+    ]
+  }
+}

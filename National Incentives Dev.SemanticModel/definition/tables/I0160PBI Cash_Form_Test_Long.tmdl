@@ -1,0 +1,135 @@
+table 'I0160PBI Cash_Form_Test_Long'
+	lineageTag: e1fe085d-2c86-4ce3-9933-9f78bbb69c04
+
+	column CompanyKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 2ae3b734-8bd9-47d7-8b93-d8d6b9ceba76
+		summarizeBy: none
+		sourceColumn: CompanyKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: d4fa7d4e-4bdf-4639-9b5e-1620a54cfee1
+		summarizeBy: none
+		sourceColumn: ScenarioKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateIntKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 668644c7-1949-4554-a2a5-aba3acb8c657
+		summarizeBy: none
+		sourceColumn: DateIntKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: ea33b23e-7edc-4bf8-8abb-44006fc1de7d
+		summarizeBy: none
+		sourceColumn: MeasureKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModelKey
+		dataType: double
+		isNullable: false
+		sourceProviderType: decimal(18, 4)
+		lineageTag: af9391fe-0780-45fa-ad32-1f68fd4903c8
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CostCenterKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: bf251d60-f256-40af-9b21-a3d9c13a6729
+		summarizeBy: none
+		sourceColumn: CostCenterKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column RegionKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 5093cbf0-6044-46fe-b051-7b6e870ae69e
+		summarizeBy: none
+		sourceColumn: RegionKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountTypeKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: c70cb5db-646d-4fc4-93cf-35e5336f8ab5
+		summarizeBy: none
+		sourceColumn: AccountTypeKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountType
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: ae736a86-d6da-40ab-9889-d425cd2ad6aa
+		summarizeBy: none
+		sourceColumn: AccountType
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: 936873d0-b700-42b8-a22f-38f0ce9a66f3
+		summarizeBy: none
+		sourceColumn: AccountKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Metric_Name
+		dataType: string
+		sourceProviderType: nvarchar(128)
+		lineageTag: 42c8ca6e-8c04-41c3-9d71-250fb5799b2b
+		summarizeBy: none
+		sourceColumn: Metric_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Metric_Value
+		dataType: double
+		sourceProviderType: decimal(18, 5)
+		lineageTag: 640d6b9b-6444-466f-bba6-1c664605be92
+		summarizeBy: none
+		sourceColumn: Metric_Value
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'I0160PBI Cash_Form_Test_Long' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Cash_Form_Test_Long = Source{[Schema="I0160PBI",Item="Cash_Form_Test_Long"]}[Data]
+				in
+				    I0160PBI_Cash_Form_Test_Long
+

@@ -1,0 +1,119 @@
+relationship b2b1f9c1-0956-4f40-a841-2855b62cad2c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DimDate.Date
+	toColumn: LocalDateTable_0cffe943-b9c1-4307-b817-f144c4308939.Date
+
+relationship 790f9cca-dd94-d4d5-a634-5919e90903ca
+	fromColumn: 'I0160PBI Incentive'.AccountKey
+	toColumn: DimAccount.AccountKey
+
+relationship 844e0f6c-76ca-e3d0-ba19-4e7635165efb
+	fromColumn: 'I0160PBI Incentive'.AccountTypeKey
+	toColumn: DimAccountType.AccountTypeKey
+
+relationship f45c2bb9-0ede-5c43-58a6-fec6dc2c967d
+	fromColumn: 'I0160PBI Incentive'.DateIntKey
+	toColumn: DimDate.DateIntKey
+
+relationship 60a692e0-e4da-168a-c8e1-aa6e1eeacfd9
+	fromColumn: 'I0160PBI Incentive'.ModelKey
+	toColumn: DimModel.ModelKey
+
+relationship 9b4df5fb-78e3-ded3-a89c-4d3e54403f44
+	fromColumn: 'I0160PBI Incentive'.RegionKey
+	toColumn: DimRegion.RegionKey
+
+relationship bde10ebd-18da-b6d0-02d2-9949e2e027e8
+	toCardinality: many
+	fromColumn: DimDate.DateKey
+	toColumn: 'I0160PBI Dim_Date'.DateIntKey
+
+relationship 5720a3a1-6588-cdd9-fd06-d309de026bf3
+	fromColumn: 'I0160PBI Incentive_audit'.DateIntKey
+	toColumn: DimDate.DateIntKey
+
+relationship 2205e595-4f62-1de3-8428-00e0ced7db11
+	fromColumn: 'I0160PBI Incentive'.MeasureKey
+	toColumn: 'I0160PBI DimMeasure'.MeasureKey
+
+relationship 55efaec1-d49a-c9ac-dff3-185f8cda80b9
+	fromColumn: 'I0160PBI Incentive_audit'.UpdatedByUserId
+	toColumn: 'I0160PBI DimUser'.UserKey
+
+relationship e4c372c0-6c6f-2582-f596-7b7e3d3d383c
+	fromColumn: 'I0160PBI Incentive'.UpdatedByUserId
+	toColumn: 'I0160PBI DimUser'.UserKey
+
+relationship 9ac5e8ee-6b4d-1891-e857-d144057df623
+	fromColumn: 'I0160PBI Incentive'.ScenarioKey
+	toColumn: 'I0160PBI DimScenario'.ScenarioKey
+
+relationship c16d3687-8959-d630-340f-c01c2701d0a9
+	fromColumn: 'I0160PBI Incentive'.CompanyKey
+	toColumn: 'I0160PBI DimCompany'.CompanyKey
+
+relationship d29129f4-b638-6aca-7bdd-3d943d726206
+	fromColumn: 'I0160PBI Cash_Form_Test'.AccountTypeKey
+	toColumn: DimAccountType.AccountTypeKey
+
+relationship 12c108fd-7916-8292-3bd3-aad5852eb92d
+	fromColumn: 'I0160PBI Cash_Form_Test'.CompanyKey
+	toColumn: 'I0160PBI DimCompany'.CompanyKey
+
+relationship 313ff2aa-7b38-643a-e9ce-f8cbdcc865b7
+	fromColumn: 'I0160PBI Cash_Form_Test'.DateIntKey
+	toColumn: DimDate.DateIntKey
+
+relationship 15c3e520-0e62-93a0-be21-84a2b85eaaf4
+	fromColumn: 'I0160PBI Cash_Form_Test'.MeasureKey
+	toColumn: 'I0160PBI DimMeasure'.MeasureKey
+
+relationship fc6bcd08-de6e-5a05-20fe-2cd1823aa01f
+	fromColumn: 'I0160PBI Cash_Form_Test'.ModelKey
+	toColumn: DimModel.ModelKey
+
+relationship 37c3f713-2340-e8fd-4a29-51511737fead
+	fromColumn: 'I0160PBI Cash_Form_Test'.RegionKey
+	toColumn: DimRegion.RegionKey
+
+relationship 56e1785e-89fb-6d25-6fb5-0eec6876eca0
+	fromColumn: 'I0160PBI Cash_Form_Test'.ScenarioKey
+	toColumn: 'I0160PBI DimScenario'.ScenarioKey
+
+relationship 3fa4591b-1ce1-989e-f950-3ffc9aa7b3ed
+	isActive: false
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.AccountKey
+	toColumn: DimAccount.AccountKey
+
+relationship 86b8d8d1-9d28-8875-f1e5-3f8ab325a5df
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.AccountTypeKey
+	toColumn: DimAccountType.AccountTypeKey
+
+relationship 10d0f188-4486-8be5-bb93-38eb41b60a4d
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.CompanyKey
+	toColumn: 'I0160PBI DimCompany'.CompanyKey
+
+relationship 31a23fa2-72b9-2585-359b-c828946b8f0a
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.DateIntKey
+	toColumn: DimDate.DateIntKey
+
+relationship aa5d3c9d-9cd5-6e46-da47-39bc0346535c
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.MeasureKey
+	toColumn: 'I0160PBI DimMeasure'.MeasureKey
+
+relationship 4e2a4b0f-bdbb-6573-263d-cc3ee6393a13
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.ModelKey
+	toColumn: DimModel.ModelKey
+
+relationship 8b6ec6fa-d69d-3d9b-a6fc-d5a77408a750
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.RegionKey
+	toColumn: DimRegion.RegionKey
+
+relationship c87e8a75-46b6-36a5-92a7-7d662fdcc6db
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.ScenarioKey
+	toColumn: 'I0160PBI DimScenario'.ScenarioKey
+
+relationship bc4e3939-d58b-7687-3907-cd90cd3467c7
+	fromColumn: 'I0160PBI Cash_Form_Test_Long'.AccountKey
+	toColumn: 'I0160PBI Dim_Account_New_Struct'.AccountKey
+

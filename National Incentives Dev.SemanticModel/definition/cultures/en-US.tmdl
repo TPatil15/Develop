@@ -1,0 +1,74 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "i0160pbi_dim_account.account_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimAccount",
+			          "ConceptualProperty": "Account_Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Account Name": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "i0160pbi_dim_account.sub_account_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimAccount",
+			          "ConceptualProperty": "Sub Account Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sub Account Name": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "i0160pbi_dim_account_new_struct.account_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "I0160PBI Dim_Account_New_Struct",
+			          "ConceptualProperty": "Account_Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Account_Name_New": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,185 @@
+table 'I0160PBI Incentive'
+	lineageTag: f4a60adb-b811-409b-8547-36350c965563
+
+	column RowId
+		dataType: int64
+		formatString: 0
+		sourceProviderType: decimal(20, 0)
+		lineageTag: 60e3a2bd-533e-469e-9ef2-15640603994e
+		summarizeBy: count
+		sourceColumn: RowId
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column RowStatusId
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 996c6488-c13a-432a-a2dc-51e46dcf9b37
+		summarizeBy: count
+		sourceColumn: RowStatusId
+
+		annotation SummarizationSetBy = Automatic
+
+	column UpdatedByUserId
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: b2216770-6ee3-45a7-bb8e-c65792c89111
+		summarizeBy: none
+		sourceColumn: UpdatedByUserId
+
+		annotation SummarizationSetBy = User
+
+	column UpdatedAt
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: datetimeoffset
+		lineageTag: 006dc572-cb87-484b-8311-d4d536626110
+		summarizeBy: none
+		sourceColumn: UpdatedAt
+
+		annotation SummarizationSetBy = Automatic
+
+	column CommitId
+		dataType: int64
+		formatString: 0
+		sourceProviderType: decimal(20, 0)
+		lineageTag: 898e7ba0-2146-48f5-8e22-c48799081488
+		summarizeBy: count
+		sourceColumn: CommitId
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyKey
+		dataType: string
+		sourceProviderType: nvarchar(max)
+		lineageTag: 2a19b564-d4e0-4cd3-9146-39a38161113d
+		summarizeBy: none
+		sourceColumn: CompanyKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioKey
+		dataType: string
+		sourceProviderType: nvarchar(max)
+		lineageTag: e6942124-3f2a-4edc-a03a-166e126b0423
+		summarizeBy: none
+		sourceColumn: ScenarioKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateIntKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 12b3efed-124b-47eb-adc5-7ab7ad7543b4
+		summarizeBy: none
+		sourceColumn: DateIntKey
+
+		annotation SummarizationSetBy = User
+
+	column MeasureKey
+		dataType: string
+		sourceProviderType: nvarchar(max)
+		lineageTag: 265ab8b2-794d-43c5-915f-a2af4a6be293
+		summarizeBy: none
+		sourceColumn: MeasureKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		formatString: 0.00
+		sourceProviderType: float
+		lineageTag: 6ff6db7b-2a3e-4c5d-b89b-bb670cc40558
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = User
+
+	column ValueComment
+		dataType: string
+		sourceProviderType: nvarchar(255)
+		lineageTag: 2804ec8c-8e48-473d-9499-8e9f558f383b
+		summarizeBy: none
+		sourceColumn: ValueComment
+
+		annotation SummarizationSetBy = Automatic
+
+	column StringValue
+		dataType: string
+		sourceProviderType: nvarchar(255)
+		lineageTag: 023432b3-762c-4281-867a-1c6ca931e6f0
+		summarizeBy: none
+		sourceColumn: StringValue
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModelKey
+		dataType: double
+		sourceProviderType: decimal(18, 4)
+		lineageTag: d7c7bc5e-37f9-4e9d-98e4-e5c4cd59b5f7
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CostCenterKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 0bfdec4c-b54d-4cf1-852a-a78ee0fc0c96
+		summarizeBy: none
+		sourceColumn: CostCenterKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountKey
+		dataType: string
+		sourceProviderType: float
+		lineageTag: 3f853823-431c-476a-95a6-bc289b910912
+		summarizeBy: none
+		sourceColumn: AccountKey
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column RegionKey
+		dataType: string
+		sourceProviderType: nvarchar(max)
+		lineageTag: 9d01add6-5412-453a-bf6f-0b5a1b762044
+		summarizeBy: none
+		sourceColumn: RegionKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountTypeKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: d787de2d-4229-498a-a093-620873021c77
+		summarizeBy: none
+		sourceColumn: AccountTypeKey
+
+		annotation SummarizationSetBy = User
+
+	partition 'I0160PBI Incentive' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Incentive = Source{[Schema="I0160PBI",Item="Incentive"]}[Data]
+				in
+				    I0160PBI_Incentive
+

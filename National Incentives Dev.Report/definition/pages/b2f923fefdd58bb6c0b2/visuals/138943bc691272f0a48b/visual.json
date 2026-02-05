@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "138943bc691272f0a48b",
+  "position": {
+    "x": 0,
+    "y": 121.58054711246201,
+    "z": 0,
+    "height": 238.29787234042556,
+    "width": 1280
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calculated Measures"
+                    }
+                  },
+                  "Property": "$CombineFilter"
+                }
+              },
+              "queryRef": "Calculated Measures.$CombineFilter",
+              "nativeQueryRef": "$CombineFilter"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

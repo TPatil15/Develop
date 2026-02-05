@@ -1,0 +1,39 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Dev I0145PBI DimUser","Dev I0145PBI DimProcess","I0160PBI Incentive","DimAccount","I0160PBI Dim_Date","DimAccountType","DimModel","DimRegion","I0160PBI Incentive_audit","I0160PBI DimMeasure","I0160PBI DimCompany","I0160PBI DimProcess","I0160PBI DimScenario","I0160PBI DimUser","I0160PBI Cash_Form_Test","I0160PBI Cash_Form_Test_Long","I0160PBI Dim_Account_New_Struct"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DateTableTemplate_d2d43220-765e-4659-8cac-05afa9933c06
+ref table DimDate
+ref table 'Dev I0145PBI DimUser'
+ref table 'Calculated Measures'
+ref table 'Dev I0145PBI DimProcess'
+ref table LocalDateTable_0cffe943-b9c1-4307-b817-f144c4308939
+ref table 'PBI Metrics'
+ref table 'I0160PBI Incentive'
+ref table DimAccount
+ref table 'I0160PBI Dim_Date'
+ref table DimAccountType
+ref table DimModel
+ref table DimRegion
+ref table 'I0160PBI Incentive_audit'
+ref table 'I0160PBI DimMeasure'
+ref table 'I0160PBI DimCompany'
+ref table 'I0160PBI DimProcess'
+ref table 'I0160PBI DimScenario'
+ref table 'I0160PBI DimUser'
+ref table 'I0160PBI Cash_Form_Test'
+ref table 'I0160PBI Cash_Form_Test_Long'
+ref table 'I0160PBI Dim_Account_New_Struct'
+
+ref cultureInfo en-US
+

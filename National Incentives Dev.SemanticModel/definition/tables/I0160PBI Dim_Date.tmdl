@@ -1,0 +1,111 @@
+table 'I0160PBI Dim_Date'
+	lineageTag: 0e8fcaec-2d84-437f-a8d1-d05165ec1370
+
+	column YearMonth
+		dataType: dateTime
+		isNullable: false
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 10e8277c-0cd3-4638-a4d7-98cd6eb67593
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DateIntKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: nvarchar(50)
+		lineageTag: 3313b6c4-8e46-4774-a1bf-23b264146858
+		summarizeBy: none
+		sourceColumn: DateIntKey
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = User
+
+	column Month_Start_Date
+		dataType: dateTime
+		isNullable: false
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 55cb16e1-204e-466b-9e16-d2f4f3095ce8
+		summarizeBy: none
+		sourceColumn: Month_Start_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Month_Last_Date
+		dataType: dateTime
+		isNullable: false
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 23581b9b-447f-443f-a395-3828e869213d
+		summarizeBy: none
+		sourceColumn: Month_Last_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Calendar_Month
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 5643c8b6-9563-4e56-b00c-7b22c22e311f
+		summarizeBy: none
+		sourceColumn: Calendar_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_Month_Start_Date
+		dataType: dateTime
+		isNullable: false
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 0b265819-e51a-441b-bfa4-e9031ac1f59a
+		summarizeBy: none
+		sourceColumn: Calendar_Month_Start_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Calendar_Month_End_Date
+		dataType: dateTime
+		isNullable: false
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 85a2b124-3c66-49c4-bd49-1010e4ecab23
+		summarizeBy: none
+		sourceColumn: Calendar_Month_End_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Calendar_Days_in_Month
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: 094f6c88-3448-4102-9ad5-ba6909b5bb27
+		summarizeBy: sum
+		sourceColumn: Calendar_Days_in_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'I0160PBI Dim_Date' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Dim_Date = Source{[Schema="I0160PBI",Item="Dim_Date"]}[Data]
+				in
+				    I0160PBI_Dim_Date
+

@@ -1,0 +1,95 @@
+table 'I0160PBI Dim_Account_New_Struct'
+	lineageTag: c3e203df-67f7-49eb-9119-bd1755dab15e
+
+	column AccountKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: e826d913-c1c0-4173-b257-4c277baf8d05
+		summarizeBy: none
+		sourceColumn: AccountKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Account_Category
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 1ff9a157-aae3-4e08-9934-81e8e85c1db9
+		summarizeBy: none
+		sourceColumn: Account_Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Account_Name
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: fd83ea97-dfa5-4792-8bf6-a0f5e819f037
+		summarizeBy: none
+		sourceColumn: Account_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Guide_File_Account_Name
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: fb9fbd52-d082-4074-81de-33495c12a7ed
+		summarizeBy: none
+		sourceColumn: Guide_File_Account_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Account_Origin
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 43026e5c-0b6d-4338-a2d3-cfe227623783
+		summarizeBy: none
+		sourceColumn: Account_Origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column Account_Name_SQL
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: c6ce8260-55ea-40f3-9293-cf72b77d9e8e
+		summarizeBy: none
+		sourceColumn: Account_Name_SQL
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountType
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: 1ed664ca-b5a3-4422-a6d7-6f324c979528
+		summarizeBy: none
+		sourceColumn: AccountType
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hide
+		dataType: boolean
+		isNullable: false
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: 523db0b0-70da-4c9d-87ae-9a17f8e3e9d3
+		summarizeBy: none
+		sourceColumn: Hide
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'I0160PBI Dim_Account_New_Struct' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Dim_Account_New_Struct = Source{[Schema="I0160PBI",Item="Dim_Account_New_Struct"]}[Data]
+				in
+				    I0160PBI_Dim_Account_New_Struct
+

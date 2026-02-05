@@ -1,0 +1,24 @@
+table 'PBI Metrics'
+	lineageTag: 28f95ea0-3a5e-4958-8306-3e84ad1ca832
+
+	measure 'Equipped MSRP' = sum(DimModel[MSRP])
+		formatString: 0
+		lineageTag: 900341d5-8a4f-49e9-9b10-5b50c7bd1a54
+
+	column Column
+		formatString: 0
+		lineageTag: 14957804-8122-4391-9986-099298320f87
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'PBI Metrics' = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 8e8544eb9bfd45d99055cb07f115fa34
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

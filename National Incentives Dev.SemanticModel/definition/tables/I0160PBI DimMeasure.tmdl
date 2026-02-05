@@ -1,0 +1,91 @@
+table 'I0160PBI DimMeasure'
+	lineageTag: f4b9d2fb-a10f-4263-b73f-39f3a4c33fdb
+
+	column MeasureKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: cb1dbbeb-c9a2-4daf-b161-b350eaaa24f0
+		summarizeBy: none
+		sourceColumn: MeasureKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureIsArchived
+		dataType: boolean
+		isNullable: false
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: cc2daea8-1713-4fae-a7ac-721e53b3092a
+		summarizeBy: none
+		sourceColumn: MeasureIsArchived
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 6d5fccc1-148c-48b5-87cc-0043463c5d97
+		summarizeBy: none
+		sourceColumn: MeasureName
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureOrganizationKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: abf9e2b1-b26c-4fe2-9a74-59ea4f161423
+		summarizeBy: count
+		sourceColumn: MeasureOrganizationKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureCategoryKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 49b4261b-8d3d-4ddb-9e20-9d9729b0be1a
+		summarizeBy: count
+		sourceColumn: MeasureCategoryKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureDescription
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(255)
+		lineageTag: 771acfa6-436f-46d3-ab84-5a826c1107bb
+		summarizeBy: none
+		sourceColumn: MeasureDescription
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureOrganization
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: 2279e97a-5809-464e-bcc9-c16f57548cef
+		summarizeBy: none
+		sourceColumn: MeasureOrganization
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeasureCategory
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: dd78734a-2d9a-40f4-822f-8b4bd334dc7b
+		summarizeBy: none
+		sourceColumn: MeasureCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'I0160PBI DimMeasure' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("aimplan-sqlne.database.windows.net", "I0160"),
+				    I0160PBI_DimMeasure = Source{[Schema="I0160PBI",Item="DimMeasure"]}[Data]
+				in
+				    I0160PBI_DimMeasure
+

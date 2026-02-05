@@ -1,0 +1,78 @@
+table DimAccount
+	lineageTag: b22e2230-4fd0-4828-9f25-e45620391197
+
+	column AccountKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: e682c6d0-f8c2-4694-b0e0-de8bcbca70b4
+		summarizeBy: none
+		sourceColumn: AccountKey
+
+		annotation SummarizationSetBy = User
+
+	column Account_Name
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: b485d1d6-641d-4fba-abe7-465b74a207ac
+		summarizeBy: none
+		sourceColumn: Account_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sub Account Name'
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: edcbe98b-a81c-43f7-ad6a-6388a3241d59
+		summarizeBy: none
+		sourceColumn: Sub Account Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Guide_File_Account_Name
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: b76338e7-afb0-4b69-9902-ffbc3e497457
+		summarizeBy: none
+		sourceColumn: Guide_File_Account_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountType
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: cdbc640f-f124-4fbd-b91e-2d30984b08f0
+		summarizeBy: none
+		sourceColumn: AccountType
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hide
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: bit
+		lineageTag: 60cd8f6b-8ce1-4f38-bf54-6e5e8954e426
+		summarizeBy: none
+		sourceColumn: Hide
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimAccount = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Dim_Account = Source{[Schema="I0160PBI",Item="Dim_Account"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(I0160PBI_Dim_Account,{{"Sub_Account_Name", "Sub Account Name"}})
+				in
+				    #"Renamed Columns"
+

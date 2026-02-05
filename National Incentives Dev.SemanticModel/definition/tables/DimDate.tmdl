@@ -1,0 +1,140 @@
+table DimDate
+	lineageTag: 96757f38-83b3-4e90-95cd-e0fb92d92949
+
+	column Date
+		formatString: Short Date
+		lineageTag: 88acc1b9-16b2-4509-bbf9-133d92f2adf5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: b2b1f9c1-0956-4f40-a841-2855b62cad2c
+			defaultHierarchy: LocalDateTable_0cffe943-b9c1-4307-b817-f144c4308939.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateKey
+		lineageTag: fb5e02e4-2d93-492f-9995-90883604ad71
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DateKey]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateIntKey
+		lineageTag: 6a2cddad-72e9-4d01-a8d8-31b702dd27ac
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DateIntKey]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		formatString: 0
+		lineageTag: 6bc7745e-d3a2-40a0-95f1-90d3373a6eb8
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Month Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quarter Number'
+		formatString: 0
+		lineageTag: e31054b7-a423-48b2-9cce-763261a40f65
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Quarter Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		formatString: 0
+		lineageTag: 22b62f1f-e6e1-4f86-9e5a-dcfc3f94cc9b
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year-Quarter
+		lineageTag: c470a845-c5e9-4aee-8493-28d9845e000d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year-Quarter]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year-Month
+		lineageTag: 2c123a9e-cca8-419b-9e92-5452fb547a6e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year-Month]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year-MonthName
+		lineageTag: 71a14a3c-f4fe-4ba4-a38e-26f71751eab1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year-MonthName]
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekDayName
+		lineageTag: 98740ee0-282a-44be-8345-378d45f47363
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [WeekDayName]
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekDayNumber
+		formatString: 0
+		lineageTag: be450081-014a-4996-b606-4da1b67ae4c2
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [WeekDayNumber]
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekNumber
+		formatString: 0
+		lineageTag: c393a1c9-15a5-41b8-b415-0ee74c09ac2e
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [WeekNumber]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year-Week
+		lineageTag: a3923c83-820c-4c5c-be7c-bf69bacd00a3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year-Week]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimDate = calculated
+		mode: import
+		source = ```
+				
+				ADDCOLUMNS(CALENDAR("2024-01-01","2029-12-31"), 
+				"DateKey",FORMAT([Date],"YYYYMM"),
+				"DateIntKey", FORMAT([Date],"YYYYMMDD"),
+				"Month Number", MONTH([Date]), 
+				"Quarter Number", QUARTER([Date]),
+				"Year",YEAR([Date]), 
+				"Year-Quarter",YEAR([Date])&" Q"& QUARTER([Date]),
+				"Year-Month",LEFT(FORMAT([Date],"yyyyMM"),6), 
+				"Year-MonthName",YEAR([Date]) & " " & Format([Date],"MMM"),
+				"WeekDayName", FORMAT([Date], "ddd"),
+				"WeekDayNumber", WEEKDAY([Date],2),
+				"WeekNumber", WEEKNUM([Date],21),
+				"Year-Week",YEAR([Date])&" w"&FORMAT(WEEKNUM([Date],21),"00")
+				)
+				```
+
+	annotation PBI_Id = 07bd7cb8e8844e1f855be3647ecdbd6f
+

@@ -1,0 +1,139 @@
+table 'Dev I0145PBI DimUser'
+	lineageTag: e0898c09-321f-476b-a226-f6572c8e7c78
+
+	measure UserKeys =
+			1274
+			 /*
+			CALCULATE (
+			    VALUES ( 'Dev I0160PBI DimUser'[UserKey] ),
+			    FILTER ( ALL (  'Dev I0160PBI DimUser'[UserPrincipalName] ),
+			     'Dev I0160PBI DimUser'[UserPrincipalName] = "Heli.Talati@volvocars.com" )
+			)
+			*/
+		formatString: 0
+		lineageTag: 935053d9-432a-4a77-8115-3d234e98f28b
+
+	column UserKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 6f272005-e3f1-4882-91d5-e3d367775a6f
+		summarizeBy: none
+		sourceColumn: UserKey
+
+		annotation SummarizationSetBy = User
+
+	column Email
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(255)
+		lineageTag: 1ce1cf40-9976-4683-8248-53d161413d26
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserPrincipalName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(255)
+		lineageTag: 0fd7bf51-e9fb-4376-a6bb-af430e570878
+		summarizeBy: none
+		sourceColumn: UserPrincipalName
+
+		annotation SummarizationSetBy = Automatic
+
+	column DisplayName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(255)
+		lineageTag: 918d769a-1c15-4b09-b1f3-0594820793ad
+		summarizeBy: none
+		sourceColumn: DisplayName
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsAdministrator
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: 6909ddca-44c5-45e6-a40c-c6e81c66a4ba
+		summarizeBy: none
+		sourceColumn: IsAdministrator
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsArchived
+		dataType: boolean
+		isNullable: false
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: ea52c2e8-f950-49be-8880-2856c6ccd8dc
+		summarizeBy: none
+		sourceColumn: IsArchived
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserRole
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 6a808f16-52a7-44a5-b3bd-055b368f0d37
+		summarizeBy: sum
+		sourceColumn: UserRole
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserOrganizationKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 4b52f63f-2ddf-45fa-bbf7-7d5141d04ba4
+		summarizeBy: count
+		sourceColumn: UserOrganizationKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserCategoryKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 13a9f04f-80cb-40f7-8239-fcdb2815178a
+		summarizeBy: none
+		sourceColumn: UserCategoryKey
+
+		annotation SummarizationSetBy = User
+
+	column UserOrganization
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: daffe067-0c4e-403e-a7ea-24181a3acf9e
+		summarizeBy: none
+		sourceColumn: UserOrganization
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserCategory
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: 9fdca315-b90e-4f30-9a38-63e2252aa8c9
+		summarizeBy: none
+		sourceColumn: UserCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dev I0145PBI DimUser' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("aimplan-sqlne.database.windows.net", "I0145"),
+				    I0145PBI_DimUser = Source{[Schema="I0145PBI",Item="DimUser"]}[Data]
+				in
+				    I0145PBI_DimUser
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

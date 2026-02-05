@@ -1,0 +1,111 @@
+table 'I0160PBI DimScenario'
+	lineageTag: 9c58516e-9681-413a-8d7a-ed0a4c48e931
+
+	column ScenarioKey
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: f2f29084-54ab-4a3b-ad8a-ed3cc79ac5c7
+		summarizeBy: none
+		sourceColumn: ScenarioKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 86ed00b9-e3f0-466a-bb0c-0177317d071e
+		summarizeBy: none
+		sourceColumn: ScenarioName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioStatus
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: tinyint
+		lineageTag: 6ca0a5e1-cd9a-42b4-a030-3fa501539c5a
+		summarizeBy: sum
+		sourceColumn: ScenarioStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioOrganizationKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 6a53fe63-7f41-48fc-ae1c-d8512abe464b
+		summarizeBy: count
+		sourceColumn: ScenarioOrganizationKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioCategoryKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: d1d8d4fc-23d5-4d77-8d3f-cbf84413c9cd
+		summarizeBy: count
+		sourceColumn: ScenarioCategoryKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioDescription
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(255)
+		lineageTag: 57f6b1fb-c2dc-4353-a7f1-ddfb65560666
+		summarizeBy: none
+		sourceColumn: ScenarioDescription
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioStartDateIntKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 90b7384d-86be-453d-94ec-d71bf1ac99ab
+		summarizeBy: count
+		sourceColumn: ScenarioStartDateIntKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioEndDateIntKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: b27b13cd-953c-4327-a3aa-ee6045641962
+		summarizeBy: count
+		sourceColumn: ScenarioEndDateIntKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioOrganization
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: f0b83ad0-f8b0-4620-b79d-365a478af2a5
+		summarizeBy: none
+		sourceColumn: ScenarioOrganization
+
+		annotation SummarizationSetBy = Automatic
+
+	column ScenarioCategory
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: 5fbdb155-473b-4a6f-902f-e4e825812955
+		summarizeBy: none
+		sourceColumn: ScenarioCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'I0160PBI DimScenario' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("aimplan-sqlne.database.windows.net", "I0160"),
+				    I0160PBI_DimScenario = Source{[Schema="I0160PBI",Item="DimScenario"]}[Data]
+				in
+				    I0160PBI_DimScenario
+

@@ -1,0 +1,31 @@
+table DimAccountType
+	lineageTag: 1cf7999f-6061-4228-8033-1d90f55a8d3c
+
+	column AccountTypeKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: b34e3873-16df-4cce-8d8b-73e3b3539523
+		summarizeBy: none
+		sourceColumn: AccountTypeKey
+
+		annotation SummarizationSetBy = User
+
+	column AccountType
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: 007c777a-1262-4a97-acf9-c2c9f961c2c1
+		summarizeBy: none
+		sourceColumn: AccountType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimAccountType = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("sqlsrv-incentives-dev.database.windows.net", "sqldb-incentives-dev"),
+				    I0160PBI_Dim_Account_Type = Source{[Schema="I0160PBI",Item="Dim_Account_Type"]}[Data]
+				in
+				    I0160PBI_Dim_Account_Type
+

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "728316713292a0e65c04",
+  "displayName": "Cash Input Form",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

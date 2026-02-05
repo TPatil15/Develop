@@ -1,0 +1,619 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "6221c5a0fae141784c7e",
+  "position": {
+    "x": 11.527093596059114,
+    "y": 121.47783251231527,
+    "z": 3000,
+    "height": 594.97536945812806,
+    "width": 1256.4532019704434,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "planningGridA86B787D407F4AE99B016A8E5AC0A27E",
+    "query": {
+      "queryState": {
+        "fields": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccount"
+                    }
+                  },
+                  "Property": "Account_Name"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Account.Account_Name",
+              "nativeQueryRef": "Account Name",
+              "displayName": "Account Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccount"
+                    }
+                  },
+                  "Property": "Sub Account Name"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Account.Sub_Account_Name",
+              "nativeQueryRef": "Sub Account Name",
+              "displayName": "Sub Account Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDate"
+                    }
+                  },
+                  "Property": "Year-Month"
+                }
+              },
+              "queryRef": "DimDate.Year-Month",
+              "nativeQueryRef": "Year-Month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Models"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.Models",
+              "nativeQueryRef": "Models"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Trim"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.Trim",
+              "nativeQueryRef": "Trim1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "Model"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.Model",
+              "nativeQueryRef": "Model1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "ValueComment"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.ValueComment",
+              "nativeQueryRef": "ValueComment2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "PNO12"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Model.PNO12",
+              "nativeQueryRef": "PNO121"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAccountType"
+                    }
+                  },
+                  "Property": "AccountType"
+                }
+              },
+              "queryRef": "I0160PBI Dim_Account_Type.AccountType",
+              "nativeQueryRef": "AccountType1"
+            }
+          ]
+        },
+        "values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "I0160PBI Incentive"
+                        }
+                      },
+                      "Property": "Value"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(I0160PBI Incentive.Value)",
+              "nativeQueryRef": "Sum of Value1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "ValueComment"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.ValueComment",
+              "nativeQueryRef": "ValueComment2"
+            }
+          ]
+        },
+        "keyFields": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "AccountKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.AccountKey",
+              "nativeQueryRef": "AccountKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "AccountTypeKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.AccountTypeKey",
+              "nativeQueryRef": "AccountTypeKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "CompanyKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.CompanyKey",
+              "nativeQueryRef": "CompanyKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "CostCenterKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.CostCenterKey",
+              "nativeQueryRef": "CostCenterKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "DateIntKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.DateIntKey",
+              "nativeQueryRef": "DateIntKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "MeasureKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.MeasureKey",
+              "nativeQueryRef": "MeasureKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "ModelKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.ModelKey",
+              "nativeQueryRef": "ModelKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "RegionKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.RegionKey",
+              "nativeQueryRef": "RegionKey"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0160PBI Incentive"
+                    }
+                  },
+                  "Property": "ScenarioKey"
+                }
+              },
+              "queryRef": "I0160PBI Incentive.ScenarioKey",
+              "nativeQueryRef": "ScenarioKey"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "configuration": [
+        {
+          "properties": {
+            "jsonValue": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"authentication\":{\"type\":0,\"instanceId\":160,\"region\":\"ne\"},\"version\":40,\"refreshAfterSave\":true,\"reportMode\":false,\"allowTopDown\":false,\"showGridOutline\":true,\"editMode\":0,\"hideToolbar\":false,\"allowCollapseExpand\":true,\"sections\":[{\"id\":\"1740684847353.369\",\"name\":\"Model\",\"fields\":[{\"field\":{\"target\":\"Year-Month\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Year-Month\",\"queryName\":\"DimDate.Year-Month\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimDate\",\"variable\":\"d2\",\"kind\":0},\"ref\":\"Year-Month\",\"kind\":2},\"rolesIndex\":{\"fields\":[2]},\"index\":14,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimDate\",\"kind\":0},\"ref\":\"Year-Month\",\"kind\":2}]},\"id\":\"1741363469336.943\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\",\"color\":\"rgb(13, 13, 13)\",\"backgroundColor\":\"rgb(245, 242, 137)\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{\"fontWeight\":\"bold\"},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"headerAlignment\":\"center\"},{\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"field\":{\"target\":\"Models\",\"type\":0},\"id\":\"1765873384673.8394\",\"headerAlignment\":\"center\"},{\"field\":{\"type\":0,\"target\":\"PNO12\"},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"PNO12\",\"queryName\":\"DimModel.PNO12\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimModel\",\"variable\":\"d3\",\"kind\":0},\"ref\":\"PNO12\",\"kind\":2},\"rolesIndex\":{\"fields\":[8]},\"index\":18,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimModel\",\"kind\":0},\"ref\":\"PNO12\",\"kind\":2}]},\"id\":\"1761589111620.013\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"headerAlignment\":\"center\",\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0},{\"field\":{\"target\":\"AccountType\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"AccountType\",\"queryName\":\"Dev I0160PBI Incentive.DimAccountType.AccountType\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"Dev I0160PBI Incentive\",\"variable\":\"d\",\"kind\":0},\"ref\":\"AccountType\",\"kind\":2},\"rolesIndex\":{\"fields\":[5]},\"index\":17,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"Dev I0160PBI Incentive\",\"kind\":0},\"ref\":\"AccountType\",\"kind\":2}]},\"id\":\"1742397953409.9045\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"headerAlignment\":\"center\"}],\"filters\":[],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"spacerSize\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\",\"color\":\"rgb(0, 0, 0)\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{\"color\":\"rgb(18, 17, 17)\"},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"type\":1,\"pinned\":0,\"values\":[{\"field\":{\"target\":\"Sum of Value\",\"type\":0},\"metadata\":{\"roles\":{\"values\":true},\"type\":{\"underlyingType\":259,\"category\":null,\"primitiveType\":3,\"extendedType\":259,\"categoryString\":null,\"text\":false,\"numeric\":true,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"format\":\"0.00\",\"displayName\":\"Sum of Value\",\"queryName\":\"Sum(Dev I0160PBI Incentive.Value)\",\"expr\":{\"_kind\":4,\"arg\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"Dev I0160PBI Incentive\",\"variable\":\"d\",\"kind\":0},\"ref\":\"Value\",\"kind\":2},\"func\":0,\"kind\":4},\"rolesIndex\":{\"values\":[0]},\"index\":7,\"isMeasure\":true,\"aggregates\":{\"minLocal\":0,\"maxLocal\":89790}},\"id\":\"1742219948678.6587\",\"editable\":true,\"scale\":1,\"allowedWeightColumnNames\":[],\"allowedValueSuggestionColumnNames\":[],\"styles\":{},\"aggregationStrategy\":0,\"format\":{\"style\":\"decimal\",\"minimumFractionDigits\":2,\"maximumFractionDigits\":2},\"dataType\":0,\"conditionalFormats\":[],\"filters\":[],\"width\":290,\"allowedValueSuggestionColumns\":[],\"allowedWeightColumns\":[],\"headerAlignment\":\"center\",\"measureKey\":\"M1\"}],\"headerAlignment\":\"left\"},{\"id\":\"1758124357318.0806\",\"name\":\"Accounts\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1758124357318.4204\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1758124357318.1594\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":true,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"Base MSRP\",\"Destination Charge\",\"Equipped MSRP\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1755892908064.8896\",\"name\":\"RV %\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1755892908064.8394\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1755892908064.2744\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":true,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"36 mo Residual %\",\"ALG 36 mo Residual %\",\"24 mo Residual %\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"percent\",\"notation\":\"standard\"}}}},{\"id\":\"1755892066005.092\",\"name\":\"Point Diff\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1755892066005.4502\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1755892066005.4001\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":true,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"RV Point Enhancement\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"percent\",\"notation\":\"standard\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1755893109924.9326\",\"name\":\"Point Diff\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1755893109924.7107\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1755893109924.4783\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":true,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"30 mo Residual %\",\"27 mo Residual %\",\"39 mo Residual %\",\"48 mo Residual %\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"percent\",\"notation\":\"standard\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1740760226719.8567\",\"name\":\"cash due\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1740760226719.1414\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1740760226719.6355\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":true,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"Total Cash due at signing\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1758124292522.4001\",\"name\":\"All Accounts\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1758124292522.6853\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1758124292522.9558\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":false,\"headerAlignment\":\"center\",\"sortByField\":[[\"sum\",\"AccountKey\",[]]]}],\"filters\":[[\"Account Name\",\"notIn\",[\"Residual\"]],\"and\",[\"Account Name\",\"notIn\",[\"Lease\"]],\"and\",[\"Account Name\",\"notIn\",[\"NonPayment\"]],\"and\",[\"Sub Account Name\",\"in\",[\"36 Month Payment\",\"Previous month payment\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1755635736860.2236\",\"name\":\"All Accounts\",\"fields\":[{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1755635736860.6992\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":false,\"headerAlignment\":\"center\",\"sortByField\":[[\"sum\",\"AccountKey\",[]]]}],\"filters\":[[\"Account Name\",\"notIn\",[\"Residual\"]],\"and\",[\"Account Name\",\"notIn\",[\"Lease\"]],\"and\",[\"Account Name\",\"notIn\",[\"NonPayment\"]],\"and\",[\"Sub Account Name\",\"in\",[\"24 month Payment\",\"27 month payment\",\"30 month payment\",\"39 month payment\",\"48 month Payment\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1740763012959.955\",\"name\":\"Lease Payment\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1740763012959.3628\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1740763012959.9019\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":false,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"0% 36M Lease Payment\",\"0% Down Net Cap Cost\",\"Previous Month 0% 36M Lease Payment\",\"Previous Month 0% Down Net Cap Cost\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1755055168393.6345\",\"name\":\"Lease factor\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1755055168393.641\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1755055168393.7812\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":false,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"36 mo Lease Factor\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"decimal\",\"notation\":\"standard\",\"minimumFractionDigits\":5,\"maximumFractionDigits\":5}}}},{\"id\":\"1754938079094.4634\",\"name\":\"Bonus\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1754938079094.069\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1754938079094.0046\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":false,\"headerAlignment\":\"center\"}],\"filters\":[[\"Account Name\",\"in\",[\"Bonus\",\"Lease Bonus\",\"Purchase Bonus\"]],\"or\",[\"Sub Account Name\",\"in\",[\"Purchase Loyalty\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1746472154543.8528\",\"name\":\"Non payment\",\"fields\":[{\"field\":{\"target\":\"Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Account Name\",\"queryName\":\"DimAccount.Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[0]},\"index\":8,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Account Name\",\"kind\":2}]},\"id\":\"1746472154543.9846\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{\"fontWeight\":\"bold\"},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":3,\"sortByField\":\"Account Name\",\"sortDescending\":true,\"headerAlignment\":\"center\"},{\"field\":{\"target\":\"Sub Account Name\",\"type\":0},\"metadata\":{\"roles\":{\"fields\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"Sub Account Name\",\"queryName\":\"DimAccount.Sub_Account_Name\",\"expr\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"variable\":\"d1\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2},\"rolesIndex\":{\"fields\":[1]},\"index\":9,\"identityExprs\":[{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"DimAccount\",\"kind\":0},\"ref\":\"Sub Account Name\",\"kind\":2}]},\"id\":\"1746472154543.826\",\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":1,\"totalRowStyling\":{},\"indentation\":4,\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"borderType\":0,\"sortDescending\":false,\"headerAlignment\":\"center\"}],\"filters\":[[\"Sub Account Name\",\"in\",[\"CCR\",\"MSRP\",\"Destination Charge\",\"Acquisition Fee\"]]],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":0,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"calculations\":{},\"formats\":{},\"rowValueFilters\":{},\"dimensionFilters\":[],\"type\":0,\"headerAlignment\":\"center\",\"defaults\":{\"calculations\":{},\"formats\":{\"1742219948678.6587\":{\"style\":\"currency\",\"notation\":\"standard\",\"currency\":\"USD\",\"minimumFractionDigits\":0,\"maximumFractionDigits\":0}}}},{\"id\":\"1743520251654.408\",\"name\":\"Comments\",\"fields\":[],\"filters\":[],\"valueFilters\":[],\"addSpacerColumnOrRow\":0,\"spacerSize\":34,\"expandedByDefault\":true,\"groupHeaderStyling\":{},\"groupingRowPosition\":1,\"totalRowPosition\":0,\"totalRowStyling\":{},\"totalLabelText\":\"Total\",\"totalLabelStyles\":{},\"borderType\":0,\"type\":1,\"pinned\":0,\"values\":[{\"field\":{\"target\":\"ValueComment\",\"type\":0},\"metadata\":{\"roles\":{\"values\":true},\"type\":{\"underlyingType\":1,\"category\":null,\"primitiveType\":1,\"extendedType\":1,\"categoryString\":null,\"text\":true,\"numeric\":false,\"integer\":false,\"bool\":false,\"dateTime\":false,\"duration\":false,\"binary\":false,\"json\":false,\"none\":false},\"displayName\":\"ValueComment\",\"queryName\":\"Min(Dev I0160PBI Incentive.ValueComment)\",\"expr\":{\"_kind\":4,\"arg\":{\"_kind\":2,\"source\":{\"_kind\":0,\"entity\":\"Dev I0160PBI Incentive\",\"variable\":\"d\",\"kind\":0},\"ref\":\"ValueComment\",\"kind\":2},\"func\":3,\"kind\":4},\"rolesIndex\":{\"values\":[1]},\"index\":18,\"isMeasure\":true},\"id\":\"1743520400944.593\",\"editable\":true,\"scale\":1,\"allowedWeightColumns\":[],\"allowedValueSuggestionColumns\":[],\"styles\":{},\"aggregationStrategy\":2,\"format\":{\"style\":\"decimal\"},\"dataType\":1,\"conditionalFormats\":[],\"filters\":[],\"commentColumnName\":\"ValueComment\",\"width\":150,\"measureKey\":\"M1\",\"headerAlignment\":\"center\"}],\"headerAlignment\":\"center\"}],\"skipHeaderInResize\":true,\"showRefreshButton\":true,\"endUserDrillColumns\":[],\"endUserLock\":{\"style\":\"solid\"},\"autoHighlightData\":true,\"selectionInformation\":{\"average\":false,\"count\":false,\"numericalCount\":false,\"max\":false,\"min\":false,\"sum\":false},\"palette\":{\"id\":1,\"name\":\"Default\",\"color1\":\"#ffb900\",\"color2\":\"#b4009e\",\"color3\":\"#00188f\",\"color4\":\"#ffb900\",\"color5\":\"#00188f\",\"color6\":\"#d83b01\",\"color7\":\"#107c10\",\"color8\":\"#5c2d91\",\"color9\":\"#8f3535\",\"color10\":\"#00188f\",\"color11\":\"#5c2d91\",\"color12\":\"#e80c0c\"},\"allowEndUserSorting\":true,\"allowExcessiveData\":true,\"rowLimit\":1200000000,\"targetTableId\":100,\"fontId\":15,\"fontSize\":10,\"rowHeaderWidth\":200,\"rowHeight\":0,\"gridSize\":3,\"gridLines\":true,\"showSelectionEditor\":false,\"oneClickSuggestions\":{\"enabled\":false,\"text\":\"Apply suggestions\",\"secondaryText\":\"\",\"condition\":[[1,\"=\",1]]}}'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fbd570737b2dc78d112a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimAccount"
+              }
+            },
+            "Property": "Account Name"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "b64212e9b04604074707",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimAccount"
+              }
+            },
+            "Property": "Sub Account Name"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "DimAccount",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "d"
+                              }
+                            },
+                            "Property": "Sub Account Name"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'1st month payment'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 24'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 30'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 39'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs 48'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'36 vs. 27'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Bonus Cash Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'CAP Cost  Reduction %'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Discounted MF'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Heated Seats & Steering Wheel'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Invoice'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Metallic Paint'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'MF Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'MF DISCOUNT FROM STD'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'National Blend'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Retailer Contribution %'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'RV Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'STD Monthly Payment'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Total Street Cost'"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Total Support'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "eda6c2d554512e1aff00",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dev I0145PBI DimUser"
+              }
+            },
+            "Property": "UserKey"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "0f04d665647a81b73018",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dev I0145PBI Incentive"
+              }
+            },
+            "Property": "ModelKey"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

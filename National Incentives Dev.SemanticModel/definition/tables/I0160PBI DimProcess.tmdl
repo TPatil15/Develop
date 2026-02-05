@@ -1,0 +1,83 @@
+table 'I0160PBI DimProcess'
+	lineageTag: 3125cbee-0c03-402f-87bc-38be263a5f3d
+
+	column SubProcessKey
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 6e9393da-39a3-40b4-b344-5887fcf1ce81
+		summarizeBy: count
+		sourceColumn: SubProcessKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProcessStepName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: 7f350135-57f7-4fb0-ad88-307136ed455f
+		summarizeBy: none
+		sourceColumn: ProcessStepName
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsArchived
+		dataType: boolean
+		isNullable: false
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: a8f350c7-f5fc-4c3d-85d5-63a473ae48e0
+		summarizeBy: none
+		sourceColumn: IsArchived
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserOrganizationKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 9d42e31f-74b5-4ae1-aaee-1d086b32c669
+		summarizeBy: count
+		sourceColumn: UserOrganizationKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserCategoryKey
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 4b330513-c59c-4956-808d-f2977034e97c
+		summarizeBy: count
+		sourceColumn: UserCategoryKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserCategory
+		dataType: string
+		sourceProviderType: nvarchar(50)
+		lineageTag: 1a7ddaac-4f62-452c-8f96-2088b02e7015
+		summarizeBy: none
+		sourceColumn: UserCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProcessName
+		dataType: string
+		isNullable: false
+		sourceProviderType: nvarchar(50)
+		lineageTag: ff00cb1e-276e-4890-9251-75a440c696ba
+		summarizeBy: none
+		sourceColumn: ProcessName
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'I0160PBI DimProcess' = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("aimplan-sqlne.database.windows.net", "I0160"),
+				    I0160PBI_DimProcess = Source{[Schema="I0160PBI",Item="DimProcess"]}[Data]
+				in
+				    I0160PBI_DimProcess
+

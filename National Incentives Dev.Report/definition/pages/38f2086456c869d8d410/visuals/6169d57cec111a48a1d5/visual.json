@@ -1,0 +1,355 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "6169d57cec111a48a1d5",
+  "position": {
+    "x": 10.391143911439114,
+    "y": 0,
+    "z": 0,
+    "height": 719.82287822878232,
+    "width": 1259.2177121771217
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "UpdatedAt"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.UpdatedAt",
+              "nativeQueryRef": "UpdatedAt"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "UpdatedByUserId"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.UpdatedByUserId",
+              "nativeQueryRef": "UpdatedByUserId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Volvo_ALG_Code"
+                }
+              },
+              "queryRef": "CountNonNull(I0160PBI MF RV National.Volvo_ALG_Code)",
+              "nativeQueryRef": "Volvo_ALG_Code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "PNO12"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.PNO12",
+              "nativeQueryRef": "PNO12"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Models"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.Models",
+              "nativeQueryRef": "Models"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "MY"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.MY",
+              "nativeQueryRef": "MY"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Market_Plan"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.Market_Plan",
+              "nativeQueryRef": "Market_Plan"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Lease_Factor_24"
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Lease_Factor_24)",
+              "nativeQueryRef": "Lease_Factor_24"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Lease_Factor_27"
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Lease_Factor_27)",
+              "nativeQueryRef": "Lease_Factor_27"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Lease_Factor_30"
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Lease_Factor_30)",
+              "nativeQueryRef": "Lease_Factor_30"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Lease_Factor_36"
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Lease_Factor_36)",
+              "nativeQueryRef": "Lease_Factor_36"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Lease_Factor_39"
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Lease_Factor_39)",
+              "nativeQueryRef": "Lease_Factor_39"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "I0145PBI MF RV National"
+                        }
+                      },
+                      "Property": "Residual_Enha_24"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Residual_Enha_24)",
+              "nativeQueryRef": "Sum of Residual_Enha_24"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "I0145PBI MF RV National"
+                        }
+                      },
+                      "Property": "Residual_Enha_27"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.Residual_Enha_27)",
+              "nativeQueryRef": "Sum of Residual_Enha_27"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Residual_Enha_30"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.Residual_Enha_30",
+              "nativeQueryRef": "Residual_Enha_30"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Residual_Enha_36"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.Residual_Enha_36",
+              "nativeQueryRef": "Residual_Enha_36"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "Residual_Enha_39"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.Residual_Enha_39",
+              "nativeQueryRef": "Residual_Enha_39"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "ALG_24"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.ALG_24",
+              "nativeQueryRef": "ALG_24"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "ALG_27"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.ALG_27",
+              "nativeQueryRef": "ALG_27"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "ALG_30"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.ALG_30",
+              "nativeQueryRef": "ALG_30"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "ALG_36"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.ALG_36",
+              "nativeQueryRef": "ALG_36"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "ALG_39"
+                }
+              },
+              "queryRef": "I0160PBI MF RV National.ALG_39",
+              "nativeQueryRef": "ALG_39"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "I0145PBI MF RV National"
+                    }
+                  },
+                  "Property": "MRM"
+                }
+              },
+              "queryRef": "Sum(I0160PBI MF RV National.MRM)",
+              "nativeQueryRef": "MRM"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
